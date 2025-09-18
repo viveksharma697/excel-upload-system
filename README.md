@@ -14,7 +14,7 @@ A PHP-based web application for uploading and processing Excel files with user d
 
 ## Requirements
 
-- PHP 8.0 or higher
+- PHP 8.2 or higher
 - MySQL 5.7+ or MariaDB 10.3+
 - Apache/Nginx web server
 - Composer (for dependency management)
