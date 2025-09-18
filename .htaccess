@@ -1,0 +1,35 @@
+# Apache configuration for Excel Upload System
+
+# Enable rewrite engine
+RewriteEngine On
+
+# File upload limits
+php_value upload_max_filesize 5M
+php_value post_max_size 6M
+php_value max_execution_time 300
+php_value memory_limit 256M
+
+# Error handling
+Options -Indexes
+ErrorDocument 404 /excelfolder/index.php
+ErrorDocument 403 /excelfolder/index.php
+
+# Security headers
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options nosniff
+    Header always set X-Frame-Options DENY
+    Header always set X-XSS-Protection "1; mode=block"
+</IfModule>
+
+# Prevent access to sensitive files
+<Files "composer.*">
+    Require all denied
+</Files>
+
+<Files "*.md">
+    Require all denied
+</Files>
+
+<Files "database_setup.sql">
+    Require all denied
+</Files>

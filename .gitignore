@@ -1,0 +1,51 @@
+# Composer dependencies
+/vendor/
+
+# Uploaded Excel files
+/uploadedExcel/*.xlsx
+/uploadedExcel/*.xls
+
+# Keep the directory but ignore all files in it
+/uploadedExcel/*
+!/uploadedExcel/.gitkeep
+
+# Configuration files with sensitive data
+# Note: You may want to create a config.example.php instead
+# /includes/config.php
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+
+# PHP specific
+*.cache
+.phpunit.cache/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Backup files
+*.bak
+*.backup
