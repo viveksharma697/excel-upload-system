@@ -148,26 +148,3 @@ Your Excel file should have the following columns (case-insensitive):
 2. **Database connection fails**: Verify database credentials in `config.php`
 3. **Composer dependencies missing**: Run `composer install`
 4. **Excel file not processing**: Ensure file has required columns with correct headers
-
-### Error Logs:
-Check your web server's error log for detailed error information.
-
-## Contributing
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add some amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
-
-## License
-
-This project is open source and available under the [MIT License](LICENSE).
-
-## Support
-
-If you encounter any issues or have questions, please open an issue on GitHub.
-
----
-
-**Note**: This is a production-ready application. Make sure to set strong database passwords and configure proper security measures for your production environment.
